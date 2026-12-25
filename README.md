@@ -16,7 +16,7 @@ Three datasets were combined:
 - GSE63060
 - GSE63061
 
-Four machine learning algorithms were explored, and a Logistic Regression model was selected for the final research application.
+Four machine learning algorithms were explored, and a Logistic Regression model was selected for the final research application
 
 ## ✨ Key Features
 
