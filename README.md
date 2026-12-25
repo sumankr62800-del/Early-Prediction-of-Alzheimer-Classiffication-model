@@ -9,14 +9,26 @@ A machine learning research project exploring Alzheimer's Disease (AD) and Contr
 ## 📌 Project Overview
 
 This project investigates the use of machine learning techniques to classify Alzheimer's Disease and Control samples using publicly available gene-expression datasets from the NCBI Gene Expression Omnibus (GEO).
-
 Three datasets were combined:
-
 - GSE140829
 - GSE63060
 - GSE63061
-
 Four machine learning algorithms were explored, and a Logistic Regression model was selected for the final research application
+
+## 🖥️ Dashboard Preview
+
+The project includes an interactive web dashboard built using **Streamlit**, allowing users to upload gene-expression data and view Alzheimer’s Disease (AD) vs Control classification results.
+
+![Alzheimer Research Classifier Dashboard](alzheimer-dashboard.webp)
+
+### Dashboard Features
+- **CSV Upload:** Upload gene-expression data with `Gene` and `Expression` columns.
+- **Model Information:** View the expected number of genes and model ROC-AUC score.
+- **Input Validation:** Check detected, matched, missing, and extra genes.
+- **Prediction Visualization:** View AD vs Control prediction probabilities through a pie chart.
+- **Model Prediction:** Display the final classification result.
+
+**Live Demo:** https://alzheimer-gene-classifier.streamlit.app/
 
 ## ✨ Key Features
 
