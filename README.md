@@ -162,7 +162,7 @@ Raw datasets are not included in this repository.
 
 ## ⚠️ Disclaimer
 
-This project is intended strictly for educational and research purposes. It is not a clinically validated diagnostic system and must not be used for medical diagnosis or treatment decisions.
+This project is intended for academic purposes. It is not a clinically validated diagnostic system and must not be used for medical diagnosis or treatment decisions.
 
 ## 👨‍💻 Project Repository
 
